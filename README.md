@@ -31,6 +31,9 @@ https://michelogundiran19-eng.github.io/worldverse-game/
 ## Prototype economy
 WorldCoins earned in this build are virtual demo currency stored in the current browser. The property and business buttons are prototype purchase demonstrations. They do not connect to real payment systems, cash, or online accounts. Clearing browser storage can erase local progress.
 
+## Publish with GitHub Pages
+The repository includes an automated GitHub Pages workflow. To enable the first deployment, open the repository's **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, then open **Actions** and allow the **Publish WORLDVERSE** workflow to run. Later pushes to `main` deploy automatically.
+
 ## Run locally
 Open `index.html` in a modern browser. No installation or external libraries are required.
 
