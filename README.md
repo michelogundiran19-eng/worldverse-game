@@ -1,26 +1,38 @@
 # WORLDVERSE
 
-A browser-playable first prototype of a worldwide open-world life simulation game.
+A browser-playable early prototype for a worldwide open-world life simulation game.
 
 ## Play the prototype
-Open the [WORLDVERSE game](https://michelogundiran19-eng.github.io/worldverse-game/) after GitHub Pages is enabled for this repository.
+https://michelogundiran19-eng.github.io/worldverse-game/
 
-## Prototype 0.1
-- Small top-down city district to explore
-- Walk around or drive the starter car
-- Enter and exit the car
-- Open and close the car boot
-- In-game smartphone mock-up with map, CAR SERVICE, taxi and wallet panels
-- Touch controls for mobile and keyboard controls for desktop
+## Prototype 0.2
+- Explore a top-down starter city district.
+- Walk around and drive the starter car.
+- Enter and exit the car.
+- Explore a city with simple pedestrian activity.
+- Use the on-screen minimap.
+- Start and complete a first delivery mission for 500 WorldCoins.
+- Keep the earned WorldCoins balance and starter property/business ownership in this browser using local storage.
+- Use the in-game phone to access jobs, property and business purchase demos, and planned services.
+- Mobile touch controls and desktop keyboard controls.
 
 ## Controls
-- **WASD / Arrow keys** or on-screen arrows: move
-- **E**: enter / exit car
-- **T**: open / close car boot
-- **P**: open / close phone
+- **WASD / Arrow keys** or on-screen arrows: move.
+- **E**: enter / exit the car.
+- **P**: open / close the phone.
+
+## First mission
+1. Open the phone.
+2. Select **Jobs • Start delivery**.
+3. Walk or drive to the gold pickup marker.
+4. Continue to the delivery marker.
+5. Receive 500 WorldCoins when the delivery is completed.
+
+## Prototype economy
+WorldCoins earned in this build are virtual demo currency stored in the current browser. The property and business buttons are prototype purchase demonstrations. They do not connect to real payment systems, cash, or online accounts. Clearing browser storage can erase local progress.
 
 ## Run locally
-Open `index.html` in a modern browser. No install or external libraries required.
+Open `index.html` in a modern browser. No installation or external libraries are required.
 
 ## Roadmap
-This is an early prototype, not the finished game. Planned next stages include a larger city, proper world map, jobs, businesses, properties, vehicle service and taxi systems, richer phone apps, saving progress, and later multiplayer.
+This is an early 2D prototype, not the finished game. Upcoming milestones include deeper property and business gameplay, vehicle ownership, larger connected regions, country-by-country world expansion, richer character and lifestyle systems, cloud saves, and carefully designed multiplayer. Real-money purchases are not implemented; they require separate security, payment-provider, legal, and age-appropriate safeguards.
